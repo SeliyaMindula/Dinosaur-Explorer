@@ -28,6 +28,10 @@ export interface WorldUiState {
   quality: QualityLevel;
   audio: AudioSettings;
   pointerLocked: boolean;
+  /** True while the graphics level is chosen automatically (see AutoQuality). */
+  autoQuality: boolean;
+  /** Short message shown on the HUD, e.g. after an automatic quality change. */
+  notice: string | null;
 }
 
 const AUDIO_KEY = 'dino-explorer:audio';
@@ -42,7 +46,7 @@ function loadAudio(): AudioSettings {
   }
 }
 
-export function createWorldStore(quality: QualityLevel) {
+export function createWorldStore(quality: QualityLevel, autoQuality = true) {
   let state: WorldUiState = {
     mode: 'intro',
     nearby: null,
@@ -51,6 +55,8 @@ export function createWorldStore(quality: QualityLevel) {
     quality,
     audio: loadAudio(),
     pointerLocked: false,
+    autoQuality,
+    notice: null,
   };
   const listeners = new Set<() => void>();
 

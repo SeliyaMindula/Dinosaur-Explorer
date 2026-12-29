@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Box, Button, IconButton, Tooltip, Typography } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import MenuIcon from '@mui/icons-material/Menu';
@@ -20,6 +20,12 @@ const Hud: React.FC<HudProps> = ({ store, touch, onInspect, onMenu }) => {
   const discovered = useWorldState(store, (s) => s.discovered);
   const dino = nearby ? getDinosaur(nearby.slug) : undefined;
   const total = HABITATS.length;
+  const notice = useWorldState(store, (s) => s.notice);
+  useEffect(() => {
+    if (!notice) return;
+    const t = window.setTimeout(() => store.set({ notice: null }), 6000);
+    return () => window.clearTimeout(t);
+  }, [notice, store]);
 
   return (
     <Box sx={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
@@ -44,6 +50,14 @@ const Hud: React.FC<HudProps> = ({ store, touch, onInspect, onMenu }) => {
           </IconButton>
         </Tooltip>
       </Box>
+
+      {notice && (
+        <Box role="status" aria-live="polite" sx={{ position: 'absolute', top: 76, left: '50%', transform: 'translateX(-50%)', px: 2, py: 1, borderRadius: 1, maxWidth: '90%', textAlign: 'center', backgroundColor: alpha(palette.midnight, 0.7), backdropFilter: 'blur(8px)' }}>
+          <Typography variant="caption" sx={{ color: palette.bone }}>
+            {notice}
+          </Typography>
+        </Box>
+      )}
 
       {/* Discovery prompt */}
       {dino && (

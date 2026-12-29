@@ -29,7 +29,7 @@ const SettingsPanel: React.FC<{ store: WorldStore }> = ({ store }) => {
           fullWidth
           size="small"
           value={quality}
-          onChange={(_, v: QualityLevel | null) => v && store.set({ quality: v })}
+          onChange={(_, v: QualityLevel | null) => v && store.set({ quality: v, autoQuality: false, notice: null })}
           aria-label="Graphics quality"
           sx={{ mt: 0.5, '& .MuiToggleButton-root': { textTransform: 'none' } }}
         >
@@ -38,7 +38,7 @@ const SettingsPanel: React.FC<{ store: WorldStore }> = ({ store }) => {
           <ToggleButton value="high">High</ToggleButton>
         </ToggleButtonGroup>
         <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 0.75 }}>
-          Affects resolution, shadows, terrain detail and draw distance. Resolution also adapts automatically to keep frame rate smooth.
+          Affects resolution, shadows, terrain detail and draw distance. Resolution adapts automatically to keep the frame rate smooth, and until you pick a level here the world also lowers it on slow devices.
         </Typography>
       </Box>
       <Box>

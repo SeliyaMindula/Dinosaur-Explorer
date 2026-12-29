@@ -62,6 +62,6 @@ export interface QualitySettings {
 
 export const QUALITY: Record<QualityLevel, QualitySettings> = {
   low: { dpr: [0.75, 1], shadows: true, shadowMapSize: 1024, terrainSegments: 160, fogDensity: 0.013, actorCullDistance: 95, postFx: 'off', environmentIntensity: 0.9 },
-  medium: { dpr: [1, 1.5], shadows: true, shadowMapSize: 2048, terrainSegments: 220, fogDensity: 0.0095, actorCullDistance: 130, postFx: 'medium', environmentIntensity: 0.75 },
-  high: { dpr: [1, 2], shadows: true, shadowMapSize: 4096, terrainSegments: 300, fogDensity: 0.008, actorCullDistance: 170, postFx: 'high', environmentIntensity: 0.75 },
+  medium: { dpr: [1, 1.25], shadows: true, shadowMapSize: 2048, terrainSegments: 220, fogDensity: 0.0095, actorCullDistance: 130, postFx: 'medium', environmentIntensity: 0.75 },
+  high: { dpr: [1, 1.5], shadows: true, shadowMapSize: 2048, terrainSegments: 300, fogDensity: 0.008, actorCullDistance: 170, postFx: 'high', environmentIntensity: 0.75 },
 };

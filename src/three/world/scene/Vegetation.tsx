@@ -202,6 +202,58 @@ interface NearbyInstancesProps {
   sink?: number;
 }
 
+interface ChunkedInstancesProps extends Omit<StaticInstancesProps, 'scaleY'> {
+  /** Chunk edge length in metres. */
+  cell: number;
+  /** Chunks whose centre is further than this from the camera are skipped (fog hides them). */
+  maxDistance: number;
+}
+
+/**
+ * Static instances split into square chunks. Each chunk has a tight bounding
+ * sphere, so three.js frustum-culls it for the camera and for the sun's shadow
+ * camera, and chunks beyond the fog are hidden entirely. Drawing one big
+ * instanced mesh instead would render every tree on the map twice per frame.
+ */
+const ChunkedInstances: React.FC<ChunkedInstancesProps> = ({ items, geometry, material, castShadow, sink = 0, cell, maxDistance }) => {
+  const chunks = useMemo(() => {
+    const map = new Map<string, { x: number; z: number; items: ScatterItem[] }>();
+    items.forEach((it) => {
+      const cx = Math.floor(it.x / cell);
+      const cz = Math.floor(it.z / cell);
+      const key = cx + ',' + cz;
+      let chunk = map.get(key);
+      if (!chunk) {
+        chunk = { x: (cx + 0.5) * cell, z: (cz + 0.5) * cell, items: [] };
+        map.set(key, chunk);
+      }
+      chunk.items.push(it);
+    });
+    return Array.from(map.values());
+  }, [items, cell]);
+  const group = useRef<THREE.Group>(null);
+  const camera = useThree((st) => st.camera);
+  useFrame(() => {
+    const g = group.current;
+    if (!g) return;
+    const reach = maxDistance + cell * 0.71;
+    const r2 = reach * reach;
+    for (const child of g.children) {
+      const { x, z } = child.userData as { x: number; z: number };
+      child.visible = (x - camera.position.x) ** 2 + (z - camera.position.z) ** 2 < r2;
+    }
+  });
+  return (
+    <group ref={group}>
+      {chunks.map((c) => (
+        <group key={c.x + ',' + c.z} userData={{ x: c.x, z: c.z }}>
+          <StaticInstances items={c.items} geometry={geometry} material={material} castShadow={castShadow} sink={sink} />
+        </group>
+      ))}
+    </group>
+  );
+};
+
 /** Distance-based rendering: only the items within `radius` of the player are drawn. */
 const NearbyInstances: React.FC<NearbyInstancesProps> = ({ items, geometry, material, runtime, radius, max, castShadow, sink = 0 }) => {
   const ref = useRef<THREE.InstancedMesh>(null);
@@ -343,11 +395,16 @@ const ROCK_VARIANTS = [[-2.8, -2.12], [0, -2.12], [3, -2.12], [-2.7, 1.58], [0.1
 const ROCK_OPTS = { variants: ROCK_VARIANTS };
 const FERN_OPTS = { alphaFoliage: true, wind: 0.05, variants: FERN_VARIANTS };
 const SHRUB_OPTS = { alphaFoliage: true, wind: 0.05, variants: SHRUB_VARIANTS };
+/**
+ * Draw distances per quality. Trees fade into the fog well before treeDistance,
+ * small props are only drawn near the player, and ground cover nearer still.
+ */
 const NEARBY = {
-  low: { fernRadius: 28, fernMax: 520, shrubRadius: 30, shrubMax: 60 },
-  medium: { fernRadius: 40, fernMax: 1100, shrubRadius: 40, shrubMax: 120 },
-  high: { fernRadius: 55, fernMax: 2000, shrubRadius: 55, shrubMax: 220 },
+  low: { treeDistance: 150, propRadius: 50, fernRadius: 28, fernMax: 450, shrubRadius: 30, shrubMax: 60 },
+  medium: { treeDistance: 185, propRadius: 65, fernRadius: 38, fernMax: 900, shrubRadius: 38, shrubMax: 110 },
+  high: { treeDistance: 220, propRadius: 85, fernRadius: 48, fernMax: 1400, shrubRadius: 48, shrubMax: 180 },
 };
+const TREE_CELL = 50;
 
 interface VegetationProps {
   scatter: ScatterItem[];
@@ -420,16 +477,16 @@ export const Vegetation: React.FC<VegetationProps> = ({ scatter, shadows, runtim
   const near = NEARBY[quality];
   return (
     <group>
-      <StaticInstances items={byKind.conifer} geometry={conifer.trunk} material={conifer.bark} castShadow={shadows} />
+      <ChunkedInstances items={byKind.conifer} geometry={conifer.trunk} material={conifer.bark} castShadow={shadows} cell={TREE_CELL} maxDistance={near.treeDistance} />
       {coniferGroups.map((items, i) => (
-        <StaticInstances key={i} items={items} geometry={conifer.variants[i]} material={conifer.needles} castShadow={shadows} />
+        <ChunkedInstances key={i} items={items} geometry={conifer.variants[i]} material={conifer.needles} castShadow={shadows} cell={TREE_CELL} maxDistance={near.treeDistance} />
       ))}
       {rocks.parts.map((g, i) => (
-        <StaticInstances key={'r' + i} items={rockGroups[i]} geometry={g} material={rocks.material} castShadow={shadows} sink={0.12} />
+        <NearbyInstances key={'r' + i} items={rockGroups[i]} geometry={g} material={rocks.material} runtime={runtime} radius={near.propRadius} max={rockGroups[i].length} castShadow={shadows} sink={0.12} />
       ))}
-      <StaticInstances items={byKind.boulder} geometry={boulder.geometry} material={boulder.material} castShadow={shadows} sink={0.18} />
-      <StaticInstances items={byKind.stump} geometry={stump.geometry} material={stump.material} castShadow={shadows} sink={0.05} />
-      <StaticInstances items={byKind.log} geometry={log.geometry} material={log.material} castShadow={shadows} sink={0.04} />
+      <NearbyInstances items={byKind.boulder} geometry={boulder.geometry} material={boulder.material} runtime={runtime} radius={near.propRadius} max={byKind.boulder.length} castShadow={shadows} sink={0.18} />
+      <NearbyInstances items={byKind.stump} geometry={stump.geometry} material={stump.material} runtime={runtime} radius={near.propRadius} max={byKind.stump.length} castShadow={shadows} sink={0.05} />
+      <NearbyInstances items={byKind.log} geometry={log.geometry} material={log.material} runtime={runtime} radius={near.propRadius} max={byKind.log.length} castShadow={shadows} sink={0.04} />
       {fern.parts.map((g, i) => (
         <NearbyInstances key={'f' + i} items={fernGroups[i]} geometry={g} material={fern.material} runtime={runtime} radius={near.fernRadius} max={Math.ceil(near.fernMax / fern.parts.length)} castShadow={false} sink={0.02} />
       ))}
