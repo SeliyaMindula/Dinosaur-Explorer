@@ -7,6 +7,8 @@ import { getDinosaur } from '../lib/dinosaurs';
 import { HABITATS } from '../three/world/worldConfig';
 import { ThreeErrorBoundary } from '../three/viewer/ErrorFallback';
 import { palette } from '../theme';
+import { usePageMeta } from '../seo/usePageMeta';
+import { worldMeta } from '../seo/meta';
 
 /** The whole 3D world (three.js, models, audio) is code-split and only fetched here. */
 const WorldExperience = lazy(() => import('../three/world/WorldExperience'));
@@ -52,6 +54,7 @@ const Loading = () => (
 );
 
 const WorldPage: React.FC = () => {
+  usePageMeta(worldMeta());
   const [params] = useSearchParams();
   const focus = params.get('focus');
   const quality = parseQuality(params.get('quality'));

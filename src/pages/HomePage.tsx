@@ -10,6 +10,10 @@ import ModelBadge from '../components/ModelBadge';
 import { getAllDinosaurs, getDatasetStats, getFeaturedDinosaur, getModelledDinosaurs } from '../lib/dinosaurs';
 import { palette } from '../theme';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
+import { usePageMeta } from '../seo/usePageMeta';
+import { homeMeta } from '../seo/meta';
+import { SITE_IMAGES } from '../lib/images';
+import ImageCredit from '../components/ImageCredit';
 
 const SectionTitle: React.FC<{ overline: string; title: string; action?: React.ReactNode }> = ({ overline, title, action }) => (
   <Stack direction="row" alignItems="flex-end" justifyContent="space-between" sx={{ mb: 4 }} spacing={2}>
@@ -26,13 +30,13 @@ const SectionTitle: React.FC<{ overline: string; title: string; action?: React.R
 );
 
 const HomePage: React.FC = () => {
+  usePageMeta(homeMeta());
   const reducedMotion = usePrefersReducedMotion();
   const featured = getFeaturedDinosaur();
   const stats = getDatasetStats();
   const modelled = getModelledDinosaurs();
   const all = getAllDinosaurs();
   const featuredCards = modelled.filter((d) => d.slug !== featured.slug).slice(0, 4);
-  const heroImage = featured.imageUrl;
 
   return (
     <>
@@ -47,10 +51,10 @@ const HomePage: React.FC = () => {
           sx={{
             position: 'absolute',
             inset: '-4%',
-            backgroundImage: `url(${heroImage})`,
+            backgroundImage: { xs: `url(${SITE_IMAGES.homeHero.small})`, md: `url(${SITE_IMAGES.homeHero.large})` },
             backgroundSize: 'cover',
             backgroundPosition: 'center 30%',
-            filter: 'saturate(0.75) contrast(1.05) brightness(0.8)',
+            filter: 'saturate(0.9) contrast(1.04) brightness(0.88)',
             animation: reducedMotion ? 'none' : 'heroDrift 28s ease-in-out infinite alternate',
             '@keyframes heroDrift': { from: { transform: 'scale(1.02) translate3d(0,0,0)' }, to: { transform: 'scale(1.1) translate3d(-1.5%, -1%, 0)' } },
           }}
@@ -65,7 +69,7 @@ const HomePage: React.FC = () => {
         />
         <Container maxWidth="xl" sx={{ position: 'relative', pb: { xs: 8, md: 12 } }}>
           <Typography variant="overline" sx={{ color: palette.gold, display: 'block', mb: 2 }}>
-            Featured · {featured.name} · {featured.period}
+            Apatosaurus beneath the conifers · rendered in the Prehistoric World
           </Typography>
           <Typography id="hero-title" variant="h1" component="h1" sx={{ fontSize: { xs: '3rem', sm: '4rem', md: '5.5rem' }, maxWidth: 900, mb: 3 }}>
             Dinosaur Explorer
@@ -116,7 +120,8 @@ const HomePage: React.FC = () => {
       <Container maxWidth="xl" component="section" sx={{ mt: { xs: 8, md: 12 } }} aria-labelledby="featured-title">
         <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', md: '1.2fr 1fr' }, gap: { xs: 4, md: 8 }, alignItems: 'center' }}>
           <Box sx={{ position: 'relative', borderRadius: 1, overflow: 'hidden' }}>
-            <DinoImage src={featured.imageUrl} name={featured.name} height={{ xs: 260, md: 440 }} />
+            <DinoImage src={featured.imageUrl} name={featured.name} height={{ xs: 260, md: 440 }} sizes="(max-width: 900px) 100vw, 50vw" />
+            <ImageCredit src={featured.imageUrl} />
             <Box sx={{ position: 'absolute', top: 16, left: 16 }}>
               <ModelBadge available={!!featured.model} />
             </Box>
@@ -221,7 +226,7 @@ const HomePage: React.FC = () => {
             borderRadius: 1,
             border: `1px solid ${alpha(palette.gold, 0.2)}`,
             p: { xs: 4, md: 8 },
-            background: `linear-gradient(100deg, ${palette.forestDeep} 0%, ${alpha(palette.forest, 0.6)} 60%, transparent 100%), url(${all.find((d) => d.slug === 'brachiosaurus')?.imageUrl ?? heroImage}) center / cover`,
+            background: `linear-gradient(100deg, ${palette.forestDeep} 0%, ${alpha(palette.forest, 0.6)} 60%, transparent 100%), url(${SITE_IMAGES.worldHero.large}) center / cover`,
           }}
         >
           <Typography variant="overline" sx={{ color: palette.gold }}>

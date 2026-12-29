@@ -1,5 +1,5 @@
 import React from 'react';
-import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { ThemeProvider } from '@mui/material/styles';
 import CssBaseline from '@mui/material/CssBaseline';
 import theme from './theme';
@@ -15,9 +15,10 @@ import NotFoundPage from './pages/NotFoundPage';
 import './App.css';
 
 /**
- * Routing uses HashRouter so every route works on GitHub Pages (static
- * hosting, sub-path deployment, no server rewrites). The site root still
- * loads exactly as before; all pages are reachable as #/route.
+ * Routing uses real paths under the GitHub Pages base path, so every page can
+ * be indexed and shared. The build writes a static HTML file per route
+ * (scripts/postbuild.js) and a 404.html fallback that boots the app for any
+ * other path. Legacy #/route URLs are rewritten on load (lib/legacyUrls.ts).
  */
 export function AppRoutes() {
   return (
@@ -43,9 +44,9 @@ function App() {
     <ThemeProvider theme={theme}>
       <CssBaseline />
       <CompareProvider>
-        <HashRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+        <BrowserRouter basename={process.env.PUBLIC_URL || undefined} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
           <AppRoutes />
-        </HashRouter>
+        </BrowserRouter>
       </CompareProvider>
     </ThemeProvider>
   );

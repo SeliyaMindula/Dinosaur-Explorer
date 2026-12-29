@@ -6,6 +6,7 @@ import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
 import { palette, fonts } from '../../theme';
 import { useCompare } from '../../compare/CompareContext';
+import { publicAsset } from '../../lib/assets';
 
 export const NAV_ITEMS = [
   { to: '/', label: 'Home', end: true },
@@ -43,7 +44,8 @@ const SiteHeader: React.FC = () => {
     >
       <Container maxWidth="xl">
         <Toolbar disableGutters sx={{ minHeight: { xs: 60, md: 72 }, gap: 2 }}>
-          <Box component={NavLink} to="/" sx={{ display: 'flex', alignItems: 'baseline', gap: 1, textDecoration: 'none', color: 'inherit', mr: 'auto' }}>
+          <Box component={NavLink} to="/" sx={{ display: 'flex', alignItems: 'center', gap: 1.25, textDecoration: 'none', color: 'inherit', mr: 'auto' }}>
+            <Box component="img" src={publicAsset('favicon.svg')} alt="" width={30} height={30} sx={{ display: 'block', borderRadius: '7px', width: { xs: 26, md: 30 }, height: { xs: 26, md: 30 } }} />
             <Typography component="span" sx={{ fontFamily: fonts.display, fontSize: { xs: '1.4rem', md: '1.6rem' }, fontWeight: 600, color: palette.bone, letterSpacing: '0.01em' }}>
               Dinosaur Explorer
             </Typography>

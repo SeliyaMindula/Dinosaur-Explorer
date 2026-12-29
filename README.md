@@ -83,3 +83,9 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+## SEO and deployment notes
+
+- Pages use real paths, such as `/Dinosaur-Explorer/dinosaurs/triceratops/`. Old `#/...` links are rewritten automatically, so existing bookmarks keep working.
+- `npm run build` runs `scripts/postbuild.js` after the React build. It writes a static HTML file per route, with that page's title, description, canonical URL, Open Graph and Twitter tags and JSON-LD, plus a readable summary for crawlers. It also writes `404.html` (the app shell for any other path), `sitemap.xml` and `robots.txt`. The metadata comes from `src/seo/meta.ts`, which the browser also uses to update `<head>` while you navigate.
+- On GitHub Pages a project site's `robots.txt` isn't read, because it isn't at the domain root. Submit `https://seliyamindula.github.io/Dinosaur-Explorer/sitemap.xml` in Google Search Console instead.

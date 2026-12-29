@@ -27,4 +27,4 @@ export const ASSET_DIRS = {
   images: 'images',
 } as const;
 
-export const BRAND_IMAGE = publicAsset('Dinosaur-Explorer.png');
+export const BRAND_IMAGE = publicAsset('logo512.png');

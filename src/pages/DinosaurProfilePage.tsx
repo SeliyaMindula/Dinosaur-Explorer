@@ -14,6 +14,10 @@ import { useCompare } from '../compare/CompareContext';
 import { isWorldResident } from '../three/world/worldConfig';
 import NotFoundPage from './NotFoundPage';
 import { palette } from '../theme';
+import { usePageMeta } from '../seo/usePageMeta';
+import { dinosaurMeta, notFoundMeta } from '../seo/meta';
+import { optimizedImageUrl } from '../lib/images';
+import ImageCredit from '../components/ImageCredit';
 
 const DinosaurViewer = lazy(() => import('../three/viewer/DinosaurViewer'));
 
@@ -62,6 +66,7 @@ const DinosaurProfilePage: React.FC = () => {
   const { slug } = useParams();
   const dino = getDinosaur(slug);
   const { isSelected, toggle, isFull } = useCompare();
+  usePageMeta(dino ? dinosaurMeta(dino) : notFoundMeta());
   if (!dino) return <NotFoundPage message="We couldn't find that dinosaur in the encyclopedia." />;
 
   const related = getRelatedDinosaurs(dino);
@@ -77,7 +82,7 @@ const DinosaurProfilePage: React.FC = () => {
           sx={{
             position: 'absolute',
             inset: 0,
-            backgroundImage: `url(${dino.imageUrl})`,
+            backgroundImage: `url(${optimizedImageUrl(dino.imageUrl)})`,
             backgroundSize: 'cover',
             backgroundPosition: 'center 30%',
             filter: 'blur(28px) saturate(0.6) brightness(0.45)',
@@ -144,7 +149,10 @@ const DinosaurProfilePage: React.FC = () => {
                 )}
               </>
             ) : (
-              <ModelUnavailable image={dino.imageUrl} name={dino.name} />
+              <>
+                <ModelUnavailable image={dino.imageUrl} name={dino.name} />
+                <ImageCredit src={dino.imageUrl} />
+              </>
             )}
 
             <Box sx={{ mt: 5 }}>
@@ -157,8 +165,13 @@ const DinosaurProfilePage: React.FC = () => {
             </Box>
 
             {dino.model && (
-              <Box sx={{ mt: 4, borderRadius: 1, overflow: 'hidden', maxWidth: 520 }}>
-                <DinoImage src={dino.imageUrl} name={dino.name} height={260} />
+              <Box component="figure" sx={{ mt: 4, mx: 0, mb: 0, maxWidth: 760 }}>
+                <Box sx={{ borderRadius: 1, overflow: 'hidden' }}>
+                  <DinoImage src={dino.imageUrl} name={dino.name} height={{ xs: 240, md: 400 }} sizes="(max-width: 900px) 100vw, 760px" />
+                </Box>
+                <Box component="figcaption">
+                  <ImageCredit src={dino.imageUrl} />
+                </Box>
               </Box>
             )}
 

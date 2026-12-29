@@ -116,3 +116,9 @@ All sound is optional and starts only after the user clicks **Enter the forest**
 - If `public/audio/ambience/forest.mp3` exists, it's looped under the synthesised ambience.
 - If `public/audio/dinosaurs/<slug>-call.mp3` exists, it plays when that species roars. Volume falls off with distance.
 - Use properly licensed recordings (for example CC0 from freesound.org) and keep files under about 500 KB (mono, 96–128 kbps).
+
+## Site images and icons
+
+- **Dinosaur images** (`public/images/`): run `npm run images` after adding or replacing one. It writes WebP copies at 480 px and 1200 px (never upscaled) to `public/images/opt/` and lists them in `src/data/imageVariants.json`. Components use them through `src/lib/images.ts`, so cards download the small copy. The originals are not changed and stay the fallback.
+- **Section artwork** (`public/images/site/`) and the social preview image `public/og-image.jpg` (1200×630) are renders of the site's own Prehistoric World on high quality, with the interface hidden. The home hero is the Apatosaurus scene, the Prehistoric World image is two Stegosaurus across the river, and the inner-page headers are forest and river views.
+- **Icons**: `favicon.svg`, `favicon.ico` (16/32/48), `logo192.png`, `logo512.png`, `apple-touch-icon.png` (180) and `icon-maskable-512.png` share one original mark: a gold three-toed track on a dark forest tile.

@@ -1,8 +1,12 @@
 import React from 'react';
 import { Link as RouterLink } from 'react-router-dom';
 import { Button, Container, Stack, Typography } from '@mui/material';
+import { usePageMeta } from '../seo/usePageMeta';
+import { notFoundMeta } from '../seo/meta';
 
-const NotFoundPage: React.FC<{ message?: string }> = ({ message = "This page doesn't exist — perhaps it went extinct." }) => (
+const NotFoundPage: React.FC<{ message?: string }> = ({ message = "This page doesn't exist — perhaps it went extinct." }) => {
+  usePageMeta(notFoundMeta());
+  return (
   <Container maxWidth="md" sx={{ pt: { xs: 16, md: 22 }, pb: 10, textAlign: 'center' }}>
     <Typography variant="overline" color="primary">
       Not found
@@ -22,6 +26,7 @@ const NotFoundPage: React.FC<{ message?: string }> = ({ message = "This page doe
       </Button>
     </Stack>
   </Container>
-);
+  );
+};
 
 export default NotFoundPage;

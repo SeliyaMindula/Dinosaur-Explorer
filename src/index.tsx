@@ -4,6 +4,10 @@ import "./index.css";
 import App from "./App";
 import reportWebVitals from "./reportWebVitals";
 import ReactGA from "react-ga4";
+import { migrateLegacyHashUrl } from "./lib/legacyUrls";
+
+// Old #/route links → /route (must run before the router reads the URL).
+migrateLegacyHashUrl();
 
 // Initialize Google Analytics with your Measurement ID
 ReactGA.initialize("G-N3CFGQH18Y");

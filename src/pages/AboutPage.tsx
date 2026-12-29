@@ -6,6 +6,10 @@ import PageHeader from '../components/PageHeader';
 import { getDatasetStats, getModelledDinosaurs } from '../lib/dinosaurs';
 import { palette } from '../theme';
 import { WORLD_ASSET_CREDITS } from '../three/world/worldAssets';
+import { usePageMeta } from '../seo/usePageMeta';
+import { aboutMeta } from '../seo/meta';
+import { SITE_IMAGES } from '../lib/images';
+import { allImageCredits } from '../lib/images';
 
 const Section: React.FC<{ title: string; children: React.ReactNode }> = ({ title, children }) => (
   <Box component="section" sx={{ py: 4, borderTop: `1px solid ${alpha(palette.bone, 0.08)}` }}>
@@ -17,11 +21,12 @@ const Section: React.FC<{ title: string; children: React.ReactNode }> = ({ title
 );
 
 const AboutPage: React.FC = () => {
+  usePageMeta(aboutMeta());
   const stats = getDatasetStats();
   const modelled = getModelledDinosaurs();
   return (
     <>
-      <PageHeader overline="About" title="About Dinosaur Explorer" subtitle="An interactive natural-history companion: a searchable encyclopedia paired with an explorable prehistoric forest." />
+      <PageHeader overline="About" title="About Dinosaur Explorer" subtitle="An interactive natural-history companion: a searchable encyclopedia paired with an explorable prehistoric forest." image={SITE_IMAGES.river} />
       <Container maxWidth="md">
         <Section title="The encyclopedia">
           <p>
@@ -57,6 +62,26 @@ const AboutPage: React.FC = () => {
             .
           </p>
         </Section>
+        {allImageCredits().length > 0 && (
+          <Section title="Image credits">
+            <p>Most encyclopedia images come with the original dataset. These are used under open licences:</p>
+            <Box component="ul" sx={{ mt: 0, mb: 3, pl: 3 }}>
+              {allImageCredits().map(({ file, credit }) => (
+                <li key={file}>
+                  “{credit.description ?? credit.title}” by {credit.author},{' '}
+                  <Link href={credit.licenseUrl} target="_blank" rel="noopener noreferrer license" color="inherit">
+                    {credit.license}
+                  </Link>
+                  , via{' '}
+                  <Link href={credit.source} target="_blank" rel="noopener noreferrer" color="inherit">
+                    Wikimedia Commons
+                  </Link>
+                  {credit.changes ? ` (${credit.changes.toLowerCase()})` : ''}.
+                </li>
+              ))}
+            </Box>
+          </Section>
+        )}
         <Section title="The Prehistoric World">
           <p>
             The Prehistoric World is a first-person forest you can explore on desktop (keyboard and mouse) or mobile (touch joystick). Its ambient sound is generated in your browser and starts only after

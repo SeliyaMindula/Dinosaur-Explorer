@@ -9,6 +9,9 @@ import { formatMetric, toKmh } from '../lib/measurements';
 import { useCompare, MAX_COMPARE } from '../compare/CompareContext';
 import { dietColor } from '../Dino';
 import { palette } from '../theme';
+import { usePageMeta } from '../seo/usePageMeta';
+import { compareMeta } from '../seo/meta';
+import { optimizedImageUrl, SITE_IMAGES } from '../lib/images';
 
 /** Average adult human height, shown only as a scale reference. */
 const HUMAN_HEIGHT_M = 1.75;
@@ -43,7 +46,7 @@ const ScaleComparison: React.FC<{ dinos: Dinosaur[] }> = ({ dinos }) => {
                     mx: 'auto',
                     maxWidth: 140,
                     borderRadius: '4px 4px 0 0',
-                    backgroundImage: `linear-gradient(0deg, ${alpha(dietColor(d.diet), 0.85)}, ${alpha(dietColor(d.diet), 0.35)}), url(${d.imageUrl})`,
+                    backgroundImage: `linear-gradient(0deg, ${alpha(dietColor(d.diet), 0.85)}, ${alpha(dietColor(d.diet), 0.35)}), url(${optimizedImageUrl(d.imageUrl, 480)})`,
                     backgroundSize: 'cover',
                     backgroundPosition: 'center',
                     backgroundBlendMode: 'multiply',
@@ -82,6 +85,7 @@ const ScaleComparison: React.FC<{ dinos: Dinosaur[] }> = ({ dinos }) => {
 };
 
 const ComparePage: React.FC = () => {
+  usePageMeta(compareMeta());
   const all = useMemo(() => getAllDinosaurs(), []);
   const { selected, set, remove, clear } = useCompare();
   const [params, setParams] = useSearchParams();
@@ -134,6 +138,7 @@ const ComparePage: React.FC = () => {
         overline="Compare"
         title="Side by side"
         subtitle={`Compare up to ${MAX_COMPARE} dinosaurs using the measurements recorded in the encyclopedia. Missing values are marked as not available — never estimated.`}
+        image={SITE_IMAGES.forest}
       />
       <Container maxWidth="xl">
         <Box sx={{ display: 'flex', gap: 2, alignItems: 'center', flexWrap: 'wrap', mb: 5 }}>
@@ -147,7 +152,7 @@ const ComparePage: React.FC = () => {
             onChange={(_, d) => d && set([...selected, d.slug])}
             renderOption={(props, d) => (
               <li {...props} key={d.slug}>
-                <Avatar src={d.imageUrl} alt="" sx={{ width: 28, height: 28, mr: 1.5 }} />
+                <Avatar src={optimizedImageUrl(d.imageUrl, 120)} alt="" sx={{ width: 28, height: 28, mr: 1.5 }} />
                 {d.name}
                 <Typography variant="caption" color="text.secondary" sx={{ ml: 'auto', pl: 2 }}>
                   {d.period}
@@ -192,7 +197,7 @@ const ComparePage: React.FC = () => {
                     {dinos.map((d) => (
                       <TableCell key={d.slug}>
                         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
-                          <Avatar src={d.imageUrl} alt="" />
+                          <Avatar src={optimizedImageUrl(d.imageUrl, 120)} alt="" />
                           <Typography component={RouterLink} to={`/dinosaurs/${d.slug}`} sx={{ fontWeight: 600, color: 'inherit', textDecoration: 'none', '&:hover': { color: palette.gold } }}>
                             {d.name}
                           </Typography>

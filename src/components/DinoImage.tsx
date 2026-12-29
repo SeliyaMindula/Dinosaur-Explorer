@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Box, BoxProps, Typography } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import { palette } from '../theme';
+import { responsiveImage } from '../lib/images';
 
 interface DinoImageProps extends Omit<BoxProps<'img'>, 'src' | 'alt'> {
   src: string;
@@ -9,13 +10,15 @@ interface DinoImageProps extends Omit<BoxProps<'img'>, 'src' | 'alt'> {
   /** CSS height of the frame. */
   height?: BoxProps['height'];
   eager?: boolean;
+  /** Rendered width hint for choosing the image size (the img sizes attribute). */
+  sizes?: string;
 }
 
 /**
  * Dataset image with a graceful, non-fake fallback when the file fails to load.
  * (Replaces the previous imperative DOM-manipulation fallback.)
  */
-const DinoImage: React.FC<DinoImageProps> = ({ src, name, height = 220, eager, sx, ...rest }) => {
+const DinoImage: React.FC<DinoImageProps> = ({ src, name, height = 220, eager, sizes = '(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 420px', sx, ...rest }) => {
   const [failed, setFailed] = useState(false);
   if (failed) {
     return (
@@ -39,9 +42,11 @@ const DinoImage: React.FC<DinoImageProps> = ({ src, name, height = 220, eager, s
   return (
     <Box
       component="img"
-      src={src}
-      alt={`${name} dinosaur`}
+      {...responsiveImage(src)}
+      sizes={sizes}
+      alt={name}
       loading={eager ? 'eager' : 'lazy'}
+      fetchPriority={eager ? 'high' : undefined}
       decoding="async"
       onError={() => setFailed(true)}
       sx={{ width: '100%', height, objectFit: 'cover', display: 'block', ...((sx as object) ?? {}) }}

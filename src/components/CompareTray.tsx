@@ -6,6 +6,7 @@ import CloseIcon from '@mui/icons-material/Close';
 import { useCompare, MAX_COMPARE } from '../compare/CompareContext';
 import { getDinosaur } from '../lib/dinosaurs';
 import { palette } from '../theme';
+import { optimizedImageUrl } from '../lib/images';
 
 /** Floating tray listing dinosaurs selected for comparison. */
 const CompareTray: React.FC = () => {
@@ -40,7 +41,7 @@ const CompareTray: React.FC = () => {
         {dinos.map((d) => (
           <Tooltip key={d!.slug} title={`Remove ${d!.name}`}>
             <Box sx={{ position: 'relative' }}>
-              <Avatar src={d!.imageUrl} alt={d!.name} sx={{ width: 36, height: 36 }} />
+              <Avatar src={optimizedImageUrl(d!.imageUrl, 120)} alt={d!.name} sx={{ width: 36, height: 36 }} />
               <IconButton
                 size="small"
                 aria-label={`Remove ${d!.name} from comparison`}
