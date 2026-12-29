@@ -104,6 +104,8 @@ How the props were processed: `gltf-transform optimize --compress meshopt --text
 - **Variants:** several Poly Haven files contain multiple variants laid out side by side (4 ferns, 4 shrubs, 6 rocks). `optimize` joins them into one mesh, and `usePropMesh(..., { variants })` in `Vegetation.tsx` splits them again by their original node positions.
 - **Quantised meshes:** the files use KHR_mesh_quantization, so geometry is dequantised to Float32 before any node transform is baked in.
 
+The heaviest props were then simplified again for performance with `gltf-transform simplify --ratio 0.3–0.45 --error 0.004–0.01` followed by `gltf-transform meshopt`. The fallen trunk went from 6.1k to 1.8k triangles, the stump from 3.3k to 1.3k, the boulder from 2.9k to 1.2k and the fern set from 2.5k to 1.1k. Their normal maps keep the surface detail.
+
 Trees are not photoscans. Poly Haven's fir_tree_01 is about 7.8 million polygons. The conifers are instanced card trees, built at runtime.
 
 ## Audio

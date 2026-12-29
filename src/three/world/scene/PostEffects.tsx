@@ -11,7 +11,7 @@ import { ToneMappingMode } from 'postprocessing';
  */
 const PostEffects: React.FC<{ high: boolean }> = ({ high }) => (
   <EffectComposer multisampling={0}>
-    <N8AO aoRadius={high ? 2.2 : 1.8} intensity={high ? 2.6 : 2.2} distanceFalloff={1.2} halfRes={!high} quality={high ? 'medium' : 'performance'} />
+    <N8AO aoRadius={high ? 2.2 : 1.8} intensity={high ? 2.6 : 2.2} distanceFalloff={1.2} halfRes depthAwareUpsampling quality={high ? 'medium' : 'performance'} />
     <Bloom intensity={0.18} luminanceThreshold={0.85} luminanceSmoothing={0.2} mipmapBlur />
     <ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
     <Vignette offset={0.32} darkness={0.5} />

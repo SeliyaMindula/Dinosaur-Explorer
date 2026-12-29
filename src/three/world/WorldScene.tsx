@@ -6,6 +6,7 @@ import { Sky, Lighting, FOG_COLOR } from './scene/Atmosphere';
 import { Terrain, Water } from './scene/Terrain';
 import { Vegetation, preloadVegetation } from './scene/Vegetation';
 import PostEffects from './scene/PostEffects';
+import AutoQuality from './AutoQuality';
 import PlayerController from './PlayerController';
 import DinosaurActor from './DinosaurActor';
 import { HABITATS } from './worldConfig';
@@ -71,6 +72,7 @@ const WorldScene: React.FC<WorldSceneProps> = ({ runtime, store, touch, reducedM
       aria-hidden
     >
       <ToneMappingSwitch post={post} />
+      <AutoQuality store={store} />
       <PerformanceMonitor onDecline={() => setDprFactor((f) => Math.max(0.5, f - 0.15))} onIncline={() => setDprFactor((f) => Math.min(1, f + 0.1))} />
       <fogExp2 attach="fog" args={[FOG_COLOR, q.fogDensity]} />
       <Suspense fallback={null}>

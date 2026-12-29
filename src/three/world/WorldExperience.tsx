@@ -31,7 +31,7 @@ import { palette, fonts } from '../../theme';
 const WorldExperience: React.FC<{ focus?: string | null; quality?: QualityLevel | null }> = ({ focus, quality }) => {
   const touch = useMemo(() => isTouchDevice(), []);
   const reducedMotion = usePrefersReducedMotion();
-  const store = useMemo(() => createWorldStore(quality ?? suggestQuality()), [quality]);
+  const store = useMemo(() => createWorldStore(quality ?? suggestQuality(), !quality), [quality]);
   const runtime = useMemo(() => {
     const spawn = focus && habitatFor(focus) ? spawnNear(focus) : { position: PLAYER_SPAWN, yaw: Math.PI };
     return createWorldRuntime(store.get().quality, spawn, store.get().audio);
