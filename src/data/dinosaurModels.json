@@ -1,0 +1,47 @@
+{
+  "_comment": "3D model registry. Keys are dinosaur slugs derived from the name field in dinosaurs.json (see src/lib/dinosaurs.ts). Dinosaurs without an entry show a '3D model unavailable' state. Animation clips are detected at runtime from the GLB; availableAnimations documents what the file is known to contain. See docs/ASSET_PIPELINE.md.",
+  "models": {
+    "tyrannosaurus-rex": {
+      "modelPath": "models/dinosaurs/tyrannosaurus-rex.glb",
+      "availableAnimations": ["Idle", "Walk", "Run", "Attack", "Jump", "Death"],
+      "hasSkeleton": false,
+      "yawOffset": 0,
+      "credit": { "title": "T-Rex", "author": "Quaternius", "license": "CC0 1.0", "source": "https://poly.pizza/m/UYtneO5FpF" }
+    },
+    "velociraptor": {
+      "modelPath": "models/dinosaurs/velociraptor.glb",
+      "availableAnimations": ["Idle", "Walk", "Run", "Attack", "Jump", "Death"],
+      "hasSkeleton": false,
+      "yawOffset": 0,
+      "credit": { "title": "Velociraptor", "author": "Quaternius", "license": "CC0 1.0", "source": "https://poly.pizza/m/cnlGH2UcDd" }
+    },
+    "triceratops": {
+      "modelPath": "models/dinosaurs/triceratops.glb",
+      "availableAnimations": ["Idle", "Walk", "Run", "Attack", "Jump", "Death"],
+      "hasSkeleton": false,
+      "yawOffset": 0,
+      "credit": { "title": "Triceratops", "author": "Quaternius", "license": "CC0 1.0", "source": "https://poly.pizza/m/IGvrUqGrRM" }
+    },
+    "stegosaurus": {
+      "modelPath": "models/dinosaurs/stegosaurus.glb",
+      "availableAnimations": ["Idle", "Walk", "Run", "Attack", "Jump", "Death"],
+      "hasSkeleton": false,
+      "yawOffset": 0,
+      "credit": { "title": "Stegosaurus", "author": "Quaternius", "license": "CC0 1.0", "source": "https://poly.pizza/m/eFcNbOlpvl" }
+    },
+    "parasaurolophus": {
+      "modelPath": "models/dinosaurs/parasaurolophus.glb",
+      "availableAnimations": ["Idle", "Walk", "Run", "Attack", "Jump", "Death"],
+      "hasSkeleton": false,
+      "yawOffset": 0,
+      "credit": { "title": "Parasaurolophus", "author": "Quaternius", "license": "CC0 1.0", "source": "https://poly.pizza/m/KeeQrrouRK" }
+    },
+    "apatosaurus": {
+      "modelPath": "models/dinosaurs/apatosaurus.glb",
+      "availableAnimations": ["Idle", "Walk", "Run", "Attack", "Jump", "Death"],
+      "hasSkeleton": false,
+      "yawOffset": 0,
+      "credit": { "title": "Apatosaurus", "author": "Quaternius", "license": "CC0 1.0", "source": "https://poly.pizza/m/fvo0x8Zk3z" }
+    }
+  }
+}

@@ -18,8 +18,8 @@ root.render(
   </React.StrictMode>
 );
 
-// Optionally, send a pageview event when the app starts
-ReactGA.send({ hitType: "pageview", page: window.location.pathname });
+// Page views (including the initial one) are sent on every route change
+// by RouteEffects in src/components/layout/Layout.tsx.
 
 // If you want to start measuring performance in your app, pass a function
 // to log results (for example: reportWebVitals(console.log))
