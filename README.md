@@ -1,3 +1,42 @@
+# Dinosaur Explorer
+
+A cinematic dinosaur encyclopedia with interactive 3D models, plus a separate first-person **Prehistoric World** to explore.
+
+Live site: https://seliyamindula.github.io/Dinosaur-Explorer/
+
+| Route | What it is |
+|---|---|
+| `#/` | Cinematic home page: featured dinosaur, collection stats, periods and diets |
+| `#/encyclopedia` | All 50 species: search, filter (diet, period, era, 3D only), sort; filters live in the URL |
+| `#/dinosaurs/:slug` | Profile: interactive 3D viewer (where a model exists), field data, discovery, fun facts, related species |
+| `#/compare` | Compare up to 4 species, with a to-scale height chart (`?d=slug,slug`) |
+| `#/world` | First-person Prehistoric Forest (`?focus=slug` starts next to a habitat) |
+| `#/about` | About the data, models and world |
+
+**Tech:** React 19, TypeScript, MUI 7, React Router 6 (HashRouter for GitHub Pages), three.js, React Three Fiber and drei.
+
+**Docs:** [Audit and preservation checklist](docs/AUDIT.md) · [3D and audio asset pipeline (Blender)](docs/ASSET_PIPELINE.md)
+
+### Project structure
+
+```
+src/data/            dinosaurs.json (source of truth), dinosaurModels.json (3D model registry)
+src/lib/             typed data access, measurement parsing, asset paths, device checks
+src/pages/           route pages
+src/components/      layout, image, badges, compare tray
+src/three/shared/    GLB loading/normalisation, animation clip player
+src/three/viewer/    reusable DinosaurViewer (canvas, loader, model, camera, toolbar, loading, errors)
+src/three/world/     Prehistoric World: config, behaviour state machine, player controller,
+                     actors, environment, audio, HUD/menus, mobile controls
+```
+
+### Prehistoric World controls
+
+Desktop: **WASD** move · **Mouse** look · **Shift** sprint · **Space** jump · **E** inspect · **Esc** menu.
+Touch: left joystick to move, drag on the right to look, buttons for sprint, jump and inspect.
+
+---
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
