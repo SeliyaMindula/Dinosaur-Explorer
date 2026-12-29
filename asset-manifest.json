@@ -1,23 +1,23 @@
 {
   "files": {
     "main.css": "/Dinosaur-Explorer/static/css/main.44e9a725.css",
-    "main.js": "/Dinosaur-Explorer/static/js/main.401645b2.js",
+    "main.js": "/Dinosaur-Explorer/static/js/main.af416dbe.js",
     "static/js/514.501fb622.chunk.js": "/Dinosaur-Explorer/static/js/514.501fb622.chunk.js",
-    "static/js/483.d693c9b7.chunk.js": "/Dinosaur-Explorer/static/js/483.d693c9b7.chunk.js",
+    "static/js/355.c24fbf97.chunk.js": "/Dinosaur-Explorer/static/js/355.c24fbf97.chunk.js",
     "static/js/453.d3cd6754.chunk.js": "/Dinosaur-Explorer/static/js/453.d3cd6754.chunk.js",
     "static/js/696.8238ef27.chunk.js": "/Dinosaur-Explorer/static/js/696.8238ef27.chunk.js",
     "static/js/356.4540a7ae.chunk.js": "/Dinosaur-Explorer/static/js/356.4540a7ae.chunk.js",
     "index.html": "/Dinosaur-Explorer/index.html",
     "main.44e9a725.css.map": "/Dinosaur-Explorer/static/css/main.44e9a725.css.map",
-    "main.401645b2.js.map": "/Dinosaur-Explorer/static/js/main.401645b2.js.map",
+    "main.af416dbe.js.map": "/Dinosaur-Explorer/static/js/main.af416dbe.js.map",
     "514.501fb622.chunk.js.map": "/Dinosaur-Explorer/static/js/514.501fb622.chunk.js.map",
-    "483.d693c9b7.chunk.js.map": "/Dinosaur-Explorer/static/js/483.d693c9b7.chunk.js.map",
+    "355.c24fbf97.chunk.js.map": "/Dinosaur-Explorer/static/js/355.c24fbf97.chunk.js.map",
     "453.d3cd6754.chunk.js.map": "/Dinosaur-Explorer/static/js/453.d3cd6754.chunk.js.map",
     "696.8238ef27.chunk.js.map": "/Dinosaur-Explorer/static/js/696.8238ef27.chunk.js.map",
     "356.4540a7ae.chunk.js.map": "/Dinosaur-Explorer/static/js/356.4540a7ae.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.44e9a725.css",
-    "static/js/main.401645b2.js"
+    "static/js/main.af416dbe.js"
   ]
 }
