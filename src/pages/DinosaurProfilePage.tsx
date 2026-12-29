@@ -8,7 +8,7 @@ import ExploreIcon from '@mui/icons-material/Explore';
 import ImageIcon from '@mui/icons-material/Image';
 import Dino, { dietColor } from '../Dino';
 import DinoImage from '../components/DinoImage';
-import { getDinosaur, getRelatedDinosaurs, heightInMetres, weightInKg } from '../lib/dinosaurs';
+import { getDinosaur, getRelatedDinosaurs, heightInMetres, lengthInMetres, weightInKg } from '../lib/dinosaurs';
 import { formatMetric, toKmh } from '../lib/measurements';
 import { useCompare } from '../compare/CompareContext';
 import { isWorldResident } from '../three/world/worldConfig';
@@ -211,12 +211,21 @@ const DinosaurProfilePage: React.FC = () => {
               <Fact label="Geological period" value={dino.period} />
               <Fact label="Diet" value={dino.diet} />
               <Fact label="Height" value={dino.height} metric={formatMetric(heightInMetres(dino), 'm')} note={dino.heightM.note} />
+              {dino.length && <Fact label="Length" value={dino.length} metric={formatMetric(lengthInMetres(dino), 'm')} note={dino.lengthM.note} />}
               <Fact label="Weight" value={dino.weight} metric={formatMetric(weightInKg(dino), 'kg')} />
               <Fact label="Top speed" value={dino.speed} metric={formatMetric(toKmh(dino.speedM), 'km/h')} note={dino.speedM.note} />
               <Fact label="Habitat" value={dino.habitat} />
               <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 2 }}>
                 Values are estimates from the encyclopedia dataset. Metric figures are unit conversions of those values.
               </Typography>
+              {dino.source && (
+                <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 1 }}>
+                  Source:{' '}
+                  <Link href={dino.source.url} target="_blank" rel="noopener noreferrer" color="inherit">
+                    {dino.source.title}
+                  </Link>
+                </Typography>
+              )}
             </Box>
           </Box>
         </Box>

@@ -4,7 +4,7 @@ import { Autocomplete, Avatar, Box, Button, Container, IconButton, Table, TableB
 import { alpha } from '@mui/material/styles';
 import CloseIcon from '@mui/icons-material/Close';
 import PageHeader from '../components/PageHeader';
-import { Dinosaur, getAllDinosaurs, getDinosaur, heightInMetres, weightInKg } from '../lib/dinosaurs';
+import { Dinosaur, getAllDinosaurs, getDinosaur, heightInMetres, lengthInMetres, weightInKg } from '../lib/dinosaurs';
 import { formatMetric, toKmh } from '../lib/measurements';
 import { useCompare, MAX_COMPARE } from '../compare/CompareContext';
 import { dietColor } from '../Dino';
@@ -110,6 +110,10 @@ const ComparePage: React.FC = () => {
     {
       label: 'Height',
       render: (d) => (heightInMetres(d) != null ? <>{d.height} <Typography component="span" variant="caption" color="text.secondary">≈ {formatMetric(heightInMetres(d), 'm')}{d.heightM.note ? ` · ${d.heightM.note}` : ''}</Typography></> : <Unavailable />),
+    },
+    {
+      label: 'Length',
+      render: (d) => (lengthInMetres(d) != null ? <>{d.length} <Typography component="span" variant="caption" color="text.secondary">≈ {formatMetric(lengthInMetres(d), 'm')}</Typography></> : <Unavailable />),
     },
     {
       label: 'Weight',

@@ -1,1 +1,182 @@
-{}
+{
+  "Archaeopteryx.jpg": {
+    "title": "Archaeopteryx lithographica by durbed.jpg",
+    "description": "Archaeopteryx lithographica chasing Compsognathus",
+    "author": "Durbed",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_by_durbed.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Albertosaurus.jpg": {
+    "title": "Albertosaurus sarcophagus cast.jpg",
+    "description": "Albertosaurus sarcophagus skeletal cast, Milwaukee Public Museum",
+    "author": "WehaveaTrex",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Albertosaurus_sarcophagus_cast.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Brontosaurus.jpg": {
+    "title": "Brontosaurus excelsus remount in the Peabody Museum.jpg",
+    "description": "Brontosaurus excelsus remount in the Peabody Museum",
+    "author": "Matthew Bellemare",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Brontosaurus_excelsus_remount_in_the_Peabody_Museum.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Protoceratops.jpg": {
+    "title": "P. andrewsi Life Reconstruction.png",
+    "description": "Protoceratops andrewsi life reconstruction",
+    "author": "Leoomas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:P._andrewsi_Life_Reconstruction.png",
+    "changes": "Resized and converted to JPEG; transparency flattened"
+  },
+  "Lambeosaurus.jpg": {
+    "title": "L. magnicristatus.png",
+    "description": "Lambeosaurus magnicristatus (3D model)",
+    "author": "Petr Menshikov",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:L._magnicristatus.png",
+    "changes": "Resized and converted to JPEG; transparency flattened"
+  },
+  "Euoplocephalus.jpg": {
+    "title": "Euoplocephalus TD.png",
+    "description": "Euoplocephalus life restoration",
+    "author": "TotalDino",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Euoplocephalus_TD.png",
+    "changes": "Resized and converted to JPEG; placed on a plain background and padded to 16:9"
+  },
+  "Suchomimus.jpg": {
+    "title": "Suchomimus paleoart.jpg",
+    "description": "Suchomimus fishing reconstruction",
+    "author": "Sauroarchive",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Suchomimus_paleoart.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Amargasaurus.jpg": {
+    "title": "Amargasaurus in Prague National Museum.jpg",
+    "description": "Amargasaurus skeleton, National Museum, Prague",
+    "author": "Jan Helebrant",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Amargasaurus_in_Prague_National_Museum.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Pachyrhinosaurus.jpg": {
+    "title": "Pachyrhinosaurus fight.png",
+    "description": "Pachyrhinosaurus perotorum head-pushing",
+    "author": "Karen Carr",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pachyrhinosaurus_fight.png",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Dreadnoughtus.jpg": {
+    "title": "Dreadnoughtus NT small.jpg",
+    "description": "Life reconstruction of Dreadnoughtus schrani",
+    "author": "Nobu Tamura",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dreadnoughtus_NT_small.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Tarbosaurus.jpg": {
+    "title": "Tarbosaurus and Saurolophus by durbed.jpg",
+    "description": "Tarbosaurus pursuing Saurolophus",
+    "author": "Durbed",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tarbosaurus_and_Saurolophus_by_durbed.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Daspletosaurus.jpg": {
+    "title": "Daspletosaurus hunting.jpg",
+    "description": "Brachylophosaurus, Daspletosaurus and Scolosaurus from the Oldman Formation",
+    "author": "ABelov2014",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Daspletosaurus_hunting.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Gorgosaurus.jpg": {
+    "title": "Gorgosaurus chasing Lambeosaurus.jpg",
+    "description": "Gorgosaurus chasing Lambeosaurus",
+    "author": "ABelov2014",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gorgosaurus_chasing_Lambeosaurus.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Camarasaurus.jpg": {
+    "title": "Camarasaurus lentus Carnegie.jpg",
+    "description": "Camarasaurus lentus, Carnegie Museum of Natural History",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Camarasaurus_lentus_Carnegie.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Mamenchisaurus.jpg": {
+    "title": "Mamenchisaurus and Chialingosaurus.jpg",
+    "description": "Mamenchisaurus and Chialingosaurus in environment",
+    "author": "ABelov2014",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_and_Chialingosaurus.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Saltasaurus.jpg": {
+    "title": "Saltasaurus environment.jpg",
+    "description": "Saltasaurus herd passing abelisaurids and Noasaurus",
+    "author": "ABelov2014",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Saltasaurus_environment.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Nigersaurus.jpg": {
+    "title": "Nigersaurus model aus.jpg",
+    "description": "Model of Nigersaurus taqueti, Australian Museum",
+    "author": "Matt Martyniuk (Dinoguy2); model by Tyler Keillor",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nigersaurus_model_aus.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Concavenator.jpg": {
+    "title": "Concavenator chasing Pelecanimimus by durbed.jpg",
+    "description": "Concavenator ambushing Pelecanimimus",
+    "author": "Durbed",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Concavenator_chasing_Pelecanimimus_by_durbed.jpg",
+    "changes": "Resized and converted to JPEG"
+  },
+  "Yutyrannus.jpg": {
+    "title": "Yutyrannus hunting Dongbeititan.png",
+    "description": "Two Yutyrannus hunting a Dongbeititan",
+    "author": "Lai bou shi",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Yutyrannus_hunting_Dongbeititan.png",
+    "changes": "Resized and converted to JPEG; transparency flattened"
+  },
+  "Deinocheirus.jpg": {
+    "title": "Deinocheirus by johnson mortimer-d9npnef.jpg",
+    "description": "Life restoration of Deinocheirus",
+    "author": "Johnson Mortimer",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Deinocheirus_by_johnson_mortimer-d9npnef.jpg",
+    "changes": "Resized and converted to JPEG"
+  }
+}

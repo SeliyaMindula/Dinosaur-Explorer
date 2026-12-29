@@ -7,7 +7,7 @@ import MenuBookIcon from '@mui/icons-material/MenuBook';
 import Dino from '../Dino';
 import DinoImage from '../components/DinoImage';
 import ModelBadge from '../components/ModelBadge';
-import { getAllDinosaurs, getDatasetStats, getFeaturedDinosaur, getModelledDinosaurs } from '../lib/dinosaurs';
+import { getAllDinosaurs, getDatasetStats, getFeaturedDinosaur, getModelledDinosaurs, sizeStat } from '../lib/dinosaurs';
 import { palette } from '../theme';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 import { usePageMeta } from '../seo/usePageMeta';
@@ -140,7 +140,7 @@ const HomePage: React.FC = () => {
               {[
                 ['Period', featured.period],
                 ['Diet', featured.diet],
-                ['Height', featured.height],
+                [sizeStat(featured).label, sizeStat(featured).value],
               ].map(([k, v]) => (
                 <Box key={k}>
                   <Typography variant="caption" color="text.secondary">

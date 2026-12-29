@@ -7,7 +7,7 @@
  *   per route (title, description, canonical, Open Graph, JSON-LD) and the
  *   sitemap, so crawlers and link previews get correct tags without JS.
  */
-import { Dinosaur, getAllDinosaurs, getDatasetStats, getModelledDinosaurs } from '../lib/dinosaurs';
+import { Dinosaur, getAllDinosaurs, getDatasetStats, getModelledDinosaurs, sizeStat } from '../lib/dinosaurs';
 
 export const SITE = {
   name: 'Dinosaur Explorer',
@@ -131,7 +131,8 @@ export function encyclopediaMeta(): PageMeta {
 
 export function dinosaurMeta(d: Dinosaur): PageMeta {
   const path = dinosaurPath(d);
-  const facts = [`Height: ${d.height}`, `weight: ${d.weight}`].join(', ');
+  const size = sizeStat(d);
+  const facts = [`${size.label}: ${size.value}`, `weight: ${d.weight}`].join(', ');
   const where = d.habitat ? `, found in ${d.habitat}` : '';
   const diet = d.diet.toLowerCase();
   const lead = `${d.name}: ${/^[aeiou]/.test(diet) ? 'an' : 'a'} ${diet} from the ${d.period}${where}. ${facts}.`;

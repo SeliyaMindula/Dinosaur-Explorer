@@ -30,7 +30,7 @@ import CompareArrowsIcon from '@mui/icons-material/CompareArrows';
 import CheckIcon from '@mui/icons-material/Check';
 import DinoImage from './components/DinoImage';
 import ModelBadge from './components/ModelBadge';
-import { Dinosaur, DinoInfo, getDinosaur, toSlug } from './lib/dinosaurs';
+import { Dinosaur, DinoInfo, getDinosaur, sizeStat, toSlug } from './lib/dinosaurs';
 import { useCompare } from './compare/CompareContext';
 import { palette } from './theme';
 
@@ -77,6 +77,7 @@ const Dino: React.FC<DinoProps> = ({ dinoInfo }) => {
   const theme = useTheme();
   const fullScreen = useMediaQuery(theme.breakpoints.down('sm'));
   const dino = 'slug' in dinoInfo ? dinoInfo : getDinosaur(toSlug(dinoInfo.name));
+  const size = sizeStat(dinoInfo);
   const slug = dino?.slug ?? toSlug(dinoInfo.name);
   const image = dino?.imageUrl ?? dinoInfo.image;
   const hasModel = !!dino?.model;
@@ -151,7 +152,7 @@ const Dino: React.FC<DinoProps> = ({ dinoInfo }) => {
           </Stack>
 
           <Box sx={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 1.5, mb: 2 }}>
-            <Stat icon={<HeightIcon fontSize="small" />} label="Height" value={dinoInfo.height} />
+            <Stat icon={<HeightIcon fontSize="small" />} label={size.label} value={size.value} />
             <Stat icon={<ScaleIcon fontSize="small" />} label="Weight" value={dinoInfo.weight} />
           </Box>
 
@@ -207,7 +208,7 @@ const Dino: React.FC<DinoProps> = ({ dinoInfo }) => {
                 {dinoInfo.description}
               </Typography>
               <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr' }, gap: 2 }}>
-                <Stat icon={<HeightIcon />} label="Height" value={dinoInfo.height} />
+                <Stat icon={<HeightIcon />} label={size.label} value={size.value} />
                 <Stat icon={<ScaleIcon />} label="Weight" value={dinoInfo.weight} />
                 <Stat icon={<LocationOnIcon />} label="Habitat" value={dinoInfo.habitat} />
                 <Stat icon={<SpeedIcon />} label="Speed" value={dinoInfo.speed} />

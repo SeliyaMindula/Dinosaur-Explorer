@@ -14,6 +14,8 @@ export interface DinoInfo {
   period: string;
   diet: string;
   height: string;
+  /** Body length, when the source gives it (most estimates are lengths, not heights). */
+  length?: string;
   weight: string;
   description: string;
   image: string;
@@ -21,6 +23,8 @@ export interface DinoInfo {
   speed?: string;
   discovery?: string;
   funFacts?: string[];
+  /** Published reference the record was compiled from. */
+  source?: { title: string; url: string };
 }
 
 export interface ModelCredit {
@@ -46,6 +50,7 @@ export interface Dinosaur extends DinoInfo {
   slug: string;
   imageUrl: string;
   heightM: Measurement;
+  lengthM: Measurement;
   weightM: Measurement;
   speedM: Measurement;
   model: DinosaurModelConfig | null;
@@ -95,6 +100,7 @@ const ALL: Dinosaur[] = (dinosaurData.dinosaurs as DinoInfo[]).map((d) => {
     slug,
     imageUrl: publicAsset(d.image),
     heightM: parseMeasurement(d.height),
+    lengthM: parseMeasurement(d.length),
     weightM: parseMeasurement(d.weight),
     speedM: parseMeasurement(d.speed),
     model: modelFor(slug),
@@ -117,6 +123,19 @@ export function getModelledDinosaurs(): Dinosaur[] {
 
 export function heightInMetres(d: Dinosaur): number | null {
   return toMetres(d.heightM);
+}
+
+export function lengthInMetres(d: Dinosaur): number | null {
+  return toMetres(d.lengthM);
+}
+
+/**
+ * The size figure to show in compact places: height when the dataset has a
+ * usable one, otherwise the documented length. Never invents a value.
+ */
+export function sizeStat(d: DinoInfo): { label: 'Height' | 'Length'; value: string } {
+  if (d.length && toMetres(parseMeasurement(d.height)) == null) return { label: 'Length', value: d.length };
+  return { label: 'Height', value: d.height };
 }
 
 export function weightInKg(d: Dinosaur): number | null {

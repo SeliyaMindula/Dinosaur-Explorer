@@ -1,10 +1,26 @@
 {
+  "Albertosaurus.jpg": {
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      480,
+      1200
+    ]
+  },
   "Allosaurus.jpg": {
     "width": 736,
     "height": 525,
     "widths": [
       480,
       736
+    ]
+  },
+  "Amargasaurus.jpg": {
+    "width": 1600,
+    "height": 885,
+    "widths": [
+      480,
+      1200
     ]
   },
   "Anchiceratops.jpg": {
@@ -30,6 +46,14 @@
       458
     ]
   },
+  "Archaeopteryx.jpg": {
+    "width": 1600,
+    "height": 1163,
+    "widths": [
+      480,
+      1200
+    ]
+  },
   "Argentinosaurus.jpg": {
     "width": 1500,
     "height": 1031,
@@ -48,6 +72,22 @@
   "Brachiosaurus.jpg": {
     "width": 1500,
     "height": 890,
+    "widths": [
+      480,
+      1200
+    ]
+  },
+  "Brontosaurus.jpg": {
+    "width": 1600,
+    "height": 773,
+    "widths": [
+      480,
+      1200
+    ]
+  },
+  "Camarasaurus.jpg": {
+    "width": 1600,
+    "height": 1253,
     "widths": [
       480,
       1200
@@ -82,6 +122,14 @@
       900
     ]
   },
+  "Concavenator.jpg": {
+    "width": 1600,
+    "height": 1163,
+    "widths": [
+      480,
+      1200
+    ]
+  },
   "Corythosaurus.jpeg": {
     "width": 261,
     "height": 193,
@@ -92,6 +140,22 @@
   "Cryolophosaurus.jpeg": {
     "width": 3840,
     "height": 2160,
+    "widths": [
+      480,
+      1200
+    ]
+  },
+  "Daspletosaurus.jpg": {
+    "width": 1600,
+    "height": 1107,
+    "widths": [
+      480,
+      1200
+    ]
+  },
+  "Deinocheirus.jpg": {
+    "width": 1600,
+    "height": 900,
     "widths": [
       480,
       1200
@@ -128,11 +192,27 @@
       736
     ]
   },
+  "Dreadnoughtus.jpg": {
+    "width": 600,
+    "height": 355,
+    "widths": [
+      480,
+      600
+    ]
+  },
   "Edmontosaurus.jpeg": {
     "width": 300,
     "height": 168,
     "widths": [
       300
+    ]
+  },
+  "Euoplocephalus.jpg": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      1200
     ]
   },
   "Gallimimus.jpeg": {
@@ -145,6 +225,14 @@
   "Giganotosaurus.jpg": {
     "width": 4032,
     "height": 2830,
+    "widths": [
+      480,
+      1200
+    ]
+  },
+  "Gorgosaurus.jpg": {
+    "width": 1600,
+    "height": 773,
     "widths": [
       480,
       1200
@@ -182,11 +270,27 @@
       1200
     ]
   },
+  "Lambeosaurus.jpg": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      1200
+    ]
+  },
   "Maiasaura.jpeg": {
     "width": 253,
     "height": 199,
     "widths": [
       253
+    ]
+  },
+  "Mamenchisaurus.jpg": {
+    "width": 1600,
+    "height": 1113,
+    "widths": [
+      480,
+      1200
     ]
   },
   "Massospondylus.jpg": {
@@ -229,6 +333,14 @@
       900
     ]
   },
+  "Nigersaurus.jpg": {
+    "width": 960,
+    "height": 638,
+    "widths": [
+      480,
+      960
+    ]
+  },
   "Ouranosaurus.jpg": {
     "width": 736,
     "height": 414,
@@ -248,6 +360,14 @@
   "Pachycephalosaurus.jpg": {
     "width": 1280,
     "height": 720,
+    "widths": [
+      480,
+      1200
+    ]
+  },
+  "Pachyrhinosaurus.jpg": {
+    "width": 1600,
+    "height": 912,
     "widths": [
       480,
       1200
@@ -276,6 +396,14 @@
       900
     ]
   },
+  "Protoceratops.jpg": {
+    "width": 1600,
+    "height": 1003,
+    "widths": [
+      480,
+      1200
+    ]
+  },
   "Psittacosaurus.jpg": {
     "width": 1200,
     "height": 675,
@@ -298,6 +426,14 @@
     "widths": [
       480,
       750
+    ]
+  },
+  "Saltasaurus.jpg": {
+    "width": 1600,
+    "height": 1095,
+    "widths": [
+      480,
+      1200
     ]
   },
   "Sauroposeidon.jpeg": {
@@ -329,6 +465,22 @@
     "height": 191,
     "widths": [
       264
+    ]
+  },
+  "Suchomimus.jpg": {
+    "width": 1600,
+    "height": 834,
+    "widths": [
+      480,
+      1200
+    ]
+  },
+  "Tarbosaurus.jpg": {
+    "width": 1600,
+    "height": 1163,
+    "widths": [
+      480,
+      1200
     ]
   },
   "Therizinosaurus.jpg": {
@@ -369,6 +521,14 @@
     "widths": [
       480,
       837
+    ]
+  },
+  "Yutyrannus.jpg": {
+    "width": 1600,
+    "height": 800,
+    "widths": [
+      480,
+      1200
     ]
   },
   "spinosaurus.jpeg": {

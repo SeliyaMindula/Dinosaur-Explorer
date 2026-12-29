@@ -88,3 +88,34 @@ describe('helpers', () => {
     expect(stats.withModels).toBe(Object.keys(modelRegistry.models).length);
   });
 });
+
+describe('sourced records', () => {
+  const credits = require('../data/imageCredits.json') as Record<string, { license: string; licenseUrl: string; source: string; author: string }>;
+  const sourced = getAllDinosaurs().filter((d) => d.source);
+
+  test('every sourced record links to its article and has a credited, openly licensed image', () => {
+    expect(sourced.length).toBeGreaterThan(0);
+    sourced.forEach((d) => {
+      expect(d.source!.url).toMatch(/^https:\/\/en\.wikipedia\.org\/wiki\//);
+      const file = d.image.split('/').pop()!;
+      const c = credits[file];
+      expect(c).toBeDefined();
+      expect(c.license).toMatch(/^(CC BY(-SA)? \d\.\d|CC0|Public domain)$/);
+      expect(c.licenseUrl).toMatch(/^https:\/\/creativecommons\.org\//);
+      expect(c.source).toMatch(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+      expect(c.author.length).toBeGreaterThan(1);
+    });
+  });
+
+  test('every credit belongs to an image that is in use', () => {
+    const used = new Set(getAllDinosaurs().map((d) => d.image.split('/').pop()));
+    Object.keys(credits).forEach((file) => expect(used.has(file)).toBe(true));
+  });
+
+  test('size falls back to length only when no height is documented', () => {
+    const { sizeStat } = require('./dinosaurs');
+    expect(sizeStat(getDinosaur('albertosaurus')!)).toEqual({ label: 'Length', value: '30 feet' });
+    expect(sizeStat(getDinosaur('daspletosaurus')!)).toEqual({ label: 'Height', value: '7.2 feet (hip height)' });
+    expect(sizeStat(getDinosaur('triceratops')!).label).toBe('Height');
+  });
+});

@@ -94,6 +94,7 @@ function bodyContent(page) {
       ['Period', d.period],
       ['Diet', d.diet],
       ['Height', d.height],
+      ['Length', d.length],
       ['Weight', d.weight],
       ['Top speed', d.speed],
       ['Habitat', d.habitat],
@@ -106,6 +107,7 @@ function bodyContent(page) {
       `<p>${esc(d.description)}</p>`,
       `<dl>${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`
     );
+    if (d.source) parts.push(`<p>Source: <a href="${esc(d.source.url)}" rel="noopener">${esc(d.source.title)}</a></p>`);
     if (d.funFacts?.length) parts.push(`<h2>Facts</h2><ul>${d.funFacts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>`);
     const related = lib.getRelatedDinosaurs(d);
     if (related.length) parts.push(`<h2>Related</h2>${dinoList(related)}`);

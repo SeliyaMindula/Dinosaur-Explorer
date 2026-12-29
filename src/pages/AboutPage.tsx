@@ -31,7 +31,7 @@ const AboutPage: React.FC = () => {
         <Section title="The encyclopedia">
           <p>
             The encyclopedia currently holds {stats.total} prehistoric animals across {stats.periods.length} geological periods, from the {stats.periods[0]?.period} to the{' '}
-            {stats.periods[stats.periods.length - 1]?.period}. Each record includes period, diet, estimated height, weight and speed, habitat, discovery notes and facts.
+            {stats.periods[stats.periods.length - 1]?.period}. Each record includes period, diet, estimated size and weight, habitat, discovery notes and facts, plus speed where it has been estimated. Newer entries link to the published article they were compiled from; values that have not been published are marked as not documented rather than guessed.
           </p>
           <p>
             A few entries — such as Pterodactyl, Quetzalcoatlus, Plesiosaurus and Mosasaurus — are prehistoric reptiles that lived alongside dinosaurs but are not dinosaurs themselves. They are kept in the

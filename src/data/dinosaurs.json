@@ -899,6 +899,449 @@
         "One of the most numerous dinosaur fossils found",
         "Lived in herds"
       ]
+    },
+    {
+      "name": "Archaeopteryx",
+      "period": "Late Jurassic",
+      "diet": "Carnivore",
+      "height": "Not documented",
+      "length": "1.6 feet",
+      "weight": "2.2 pounds",
+      "description": "Archaeopteryx is a genus of bird-like dinosaur that lived about 150 million years ago in what is now southern Germany. Long regarded as the oldest known bird, it is a key transitional fossil between non-avian dinosaurs and birds.",
+      "image": "/Dinosaur-Explorer/images/Archaeopteryx.jpg",
+      "habitat": "Europe (southern Germany)",
+      "discovery": "A single feather was described in 1861 by Hermann von Meyer; the first skeleton was found the same year near Langenaltheim, Germany",
+      "funFacts": [
+        "Similar in size to a Eurasian magpie",
+        "Had teeth, three clawed fingers and a long bony tail as well as feathers",
+        "All known fossils come from limestone near Solnhofen, Germany",
+        "It most likely hunted small prey with its jaws or claws"
+      ],
+      "source": {
+        "title": "Wikipedia: Archaeopteryx",
+        "url": "https://en.wikipedia.org/wiki/Archaeopteryx"
+      }
+    },
+    {
+      "name": "Albertosaurus",
+      "period": "Late Cretaceous",
+      "diet": "Carnivore",
+      "height": "Not documented",
+      "length": "30 feet",
+      "weight": "6,600 pounds",
+      "description": "Albertosaurus is a genus of tyrannosaurid dinosaur that lived in northwestern North America about 71 million years ago. Smaller than its relative Tyrannosaurus, it grew to 8–9 metres long and weighed 1.7–3 tonnes.",
+      "image": "/Dinosaur-Explorer/images/Albertosaurus.jpg",
+      "habitat": "North America (Alberta, Canada)",
+      "speed": "13 mph (walking)",
+      "discovery": "The type specimen, a partial skull, was collected in 1884 from the Horseshoe Canyon Formation in Alberta",
+      "funFacts": [
+        "Named after the Canadian province of Alberta",
+        "A bonebed with 26 individuals suggests it may have lived in groups",
+        "Fossils of more than 30 individuals are known",
+        "Its skull was about 1 metre long in the largest adults"
+      ],
+      "source": {
+        "title": "Wikipedia: Albertosaurus",
+        "url": "https://en.wikipedia.org/wiki/Albertosaurus"
+      }
+    },
+    {
+      "name": "Brontosaurus",
+      "period": "Late Jurassic",
+      "diet": "Herbivore",
+      "height": "Not documented",
+      "length": "75 feet",
+      "weight": "44,000 pounds",
+      "description": "Brontosaurus, the \"thunder lizard\", is a genus of long-necked sauropod that lived 156 to 146 million years ago in the Morrison Formation of the western United States. Long treated as a synonym of Apatosaurus, it was found to be distinct in 2015.",
+      "image": "/Dinosaur-Explorer/images/Brontosaurus.jpg",
+      "habitat": "North America (Utah and Wyoming)",
+      "speed": "19 mph",
+      "discovery": "Described in 1879 by Othniel Charles Marsh from a partial skeleton found at Como Bluff, Wyoming",
+      "funFacts": [
+        "Its name means \"thunder lizard\"",
+        "Its tail ended in a whip-like structure",
+        "Young Brontosaurus may have reached adult size in about 15 years",
+        "A 2015 study separated it from Apatosaurus"
+      ],
+      "source": {
+        "title": "Wikipedia: Brontosaurus",
+        "url": "https://en.wikipedia.org/wiki/Brontosaurus"
+      }
+    },
+    {
+      "name": "Protoceratops",
+      "period": "Late Cretaceous",
+      "diet": "Herbivore",
+      "height": "Not documented",
+      "length": "8.2 feet",
+      "weight": "229 pounds",
+      "description": "Protoceratops is a genus of small horned dinosaur that lived in Asia around 75 to 71 million years ago. It had a large skull, a neck frill and a parrot-like beak, and grew to about 2–2.5 metres long.",
+      "image": "/Dinosaur-Explorer/images/Protoceratops.jpg",
+      "habitat": "Mongolia and China, Asia",
+      "speed": "1.9 mph (walking)",
+      "discovery": "The first skull was found in 1922 by photographer James B. Shackelford of the Central Asiatic Expeditions; the genus was described in 1923",
+      "funFacts": [
+        "The famous \"Fighting Dinosaurs\" fossil shows one locked in combat with a Velociraptor",
+        "Its name means \"first horned face\"",
+        "Juveniles could walk on two legs when needed",
+        "Its wide, shovel-clawed feet would have helped it dig through sand"
+      ],
+      "source": {
+        "title": "Wikipedia: Protoceratops",
+        "url": "https://en.wikipedia.org/wiki/Protoceratops"
+      }
+    },
+    {
+      "name": "Lambeosaurus",
+      "period": "Late Cretaceous",
+      "diet": "Herbivore",
+      "height": "Not documented",
+      "length": "25 feet",
+      "weight": "7,500 pounds",
+      "description": "Lambeosaurus is a genus of crested hadrosaurid dinosaur that lived in western North America during the Late Cretaceous, between about 76.5 and 74.4 million years ago. Adults reached 7–7.7 metres long and could walk on two or four legs.",
+      "image": "/Dinosaur-Explorer/images/Lambeosaurus.jpg",
+      "habitat": "North America (Alberta, Canada)",
+      "discovery": "Named Lambeosaurus lambei in 1923 by William A. Parks, honouring palaeontologist Lawrence M. Lambe",
+      "funFacts": [
+        "Its hollow head crest may have worked as a resonator for calls",
+        "The crest also helped tell species and individuals apart",
+        "Skin impressions show unornamented scales",
+        "Juveniles are almost indistinguishable from young Corythosaurus"
+      ],
+      "source": {
+        "title": "Wikipedia: Lambeosaurus",
+        "url": "https://en.wikipedia.org/wiki/Lambeosaurus"
+      }
+    },
+    {
+      "name": "Euoplocephalus",
+      "period": "Late Cretaceous",
+      "diet": "Herbivore",
+      "height": "Not documented",
+      "length": "17 feet",
+      "weight": "4,400 pounds",
+      "description": "Euoplocephalus is a genus of large armoured ankylosaurid dinosaur from the Late Cretaceous of Canada. About 5.3 metres long and 2 tonnes, it had a low, wide body covered in bony plates and a heavy club at the end of its tail.",
+      "image": "/Dinosaur-Explorer/images/Euoplocephalus.jpg",
+      "habitat": "North America (Alberta, Canada)",
+      "discovery": "The first fossil was found in 1897 in Alberta; it was named Stereocephalus in 1902 and renamed Euoplocephalus in 1910",
+      "funFacts": [
+        "Its first name, Stereocephalus, was already taken by an insect",
+        "Two bony rings protected its neck",
+        "It could defend itself with a heavy tail club",
+        "Its horny beak bit off plants that were digested in a large gut"
+      ],
+      "source": {
+        "title": "Wikipedia: Euoplocephalus",
+        "url": "https://en.wikipedia.org/wiki/Euoplocephalus"
+      }
+    },
+    {
+      "name": "Suchomimus",
+      "period": "Early Cretaceous",
+      "diet": "Carnivore",
+      "height": "Not documented",
+      "length": "36 feet",
+      "weight": "11,700 pounds",
+      "description": "Suchomimus is a genus of spinosaurid dinosaur that lived about 112 million years ago in what is now Niger. Its long, low, crocodile-like skull and conical teeth suggest it mainly hunted fish in shallow water.",
+      "image": "/Dinosaur-Explorer/images/Suchomimus.jpg",
+      "habitat": "Niger, Africa",
+      "discovery": "Described in 1998 by Paul Sereno and colleagues from fossils found in 1997 in the Elrhaz Formation",
+      "funFacts": [
+        "Its name means \"crocodile mimic\"",
+        "Each thumb bore a large, curved claw",
+        "A low sail ran along its back",
+        "A 2025 study estimated the holotype at 5.3 tonnes"
+      ],
+      "source": {
+        "title": "Wikipedia: Suchomimus",
+        "url": "https://en.wikipedia.org/wiki/Suchomimus"
+      }
+    },
+    {
+      "name": "Amargasaurus",
+      "period": "Early Cretaceous",
+      "diet": "Herbivore",
+      "height": "8.9 feet (maximum head height)",
+      "length": "43 feet",
+      "weight": "8,800 pounds",
+      "description": "Amargasaurus is a genus of small sauropod that lived 130 to 120 million years ago in what is now Argentina. It is best known for two parallel rows of tall spines along its neck and back, taller than in any other known sauropod.",
+      "image": "/Dinosaur-Explorer/images/Amargasaurus.jpg",
+      "habitat": "Argentina, South America",
+      "discovery": "The only known skeleton was discovered in February 1984 by Guillermo Rougier on an expedition led by José Bonaparte",
+      "funFacts": [
+        "Its name means \"La Amarga lizard\"",
+        "Its neck spines may have supported a sail or horn sheaths",
+        "It probably fed at mid-height, with its snout about 80 cm above the ground",
+        "Its single skeleton is virtually complete"
+      ],
+      "source": {
+        "title": "Wikipedia: Amargasaurus",
+        "url": "https://en.wikipedia.org/wiki/Amargasaurus"
+      }
+    },
+    {
+      "name": "Pachyrhinosaurus",
+      "period": "Late Cretaceous",
+      "diet": "Herbivore",
+      "height": "Not documented",
+      "length": "26 feet",
+      "weight": "8,800 pounds",
+      "description": "Pachyrhinosaurus is a genus of centrosaurine horned dinosaur from the Late Cretaceous of North America. Instead of a nose horn, adults had a thick bony boss on the snout. Three species are known from Alberta and Alaska.",
+      "image": "/Dinosaur-Explorer/images/Pachyrhinosaurus.jpg",
+      "habitat": "North America (Alberta and Alaska)",
+      "discovery": "First discovered by Charles M. Sternberg in Alberta in 1946 and named in 1950",
+      "funFacts": [
+        "Its name means \"thick-nosed lizard\"",
+        "Over a dozen partial skulls have been found",
+        "P. perotorum lived as far north as Alaska",
+        "It is the most species-rich genus of centrosaurines"
+      ],
+      "source": {
+        "title": "Wikipedia: Pachyrhinosaurus",
+        "url": "https://en.wikipedia.org/wiki/Pachyrhinosaurus"
+      }
+    },
+    {
+      "name": "Dreadnoughtus",
+      "period": "Late Cretaceous",
+      "diet": "Herbivore",
+      "height": "Not documented",
+      "length": "85 feet",
+      "weight": "108,000 pounds",
+      "description": "Dreadnoughtus is a giant titanosaur that lived about 76 to 70 million years ago in what is now Argentina. Its immature type specimen measured about 26 metres long and is one of the largest land animals known from reasonably complete remains.",
+      "image": "/Dinosaur-Explorer/images/Dreadnoughtus.jpg",
+      "habitat": "Patagonia, Argentina",
+      "discovery": "Discovered in 2005 by Kenneth Lacovara in the Cerro Fortaleza Formation, Santa Cruz Province, Argentina",
+      "funFacts": [
+        "Its name means \"fears nothing\"",
+        "It is named after the dreadnought battleship",
+        "Excavating the bones took four austral summers",
+        "Mass estimates range widely, with the original study giving about 59 tonnes"
+      ],
+      "source": {
+        "title": "Wikipedia: Dreadnoughtus",
+        "url": "https://en.wikipedia.org/wiki/Dreadnoughtus"
+      }
+    },
+    {
+      "name": "Tarbosaurus",
+      "period": "Late Cretaceous",
+      "diet": "Carnivore",
+      "height": "Not documented",
+      "length": "39 feet",
+      "weight": "11,000 pounds",
+      "description": "Tarbosaurus is a genus of large tyrannosaurid that lived in Asia during the Maastrichtian age of the Late Cretaceous. A close relative of Tyrannosaurus, its largest specimens reached 10–12 metres long and 4.5–5 tonnes.",
+      "image": "/Dinosaur-Explorer/images/Tarbosaurus.jpg",
+      "habitat": "Mongolia and China, Asia",
+      "discovery": "A skull was found in 1946 by a Soviet-Mongolian expedition to the Gobi Desert; Evgeny Maleev named it Tyrannosaurus bataar in 1955",
+      "funFacts": [
+        "Its name means \"alarming lizard\"",
+        "It had about sixty large teeth",
+        "Its arms were the smallest relative to body size of all tyrannosaurids",
+        "Dozens of specimens are known, including complete skulls"
+      ],
+      "source": {
+        "title": "Wikipedia: Tarbosaurus",
+        "url": "https://en.wikipedia.org/wiki/Tarbosaurus"
+      }
+    },
+    {
+      "name": "Daspletosaurus",
+      "period": "Late Cretaceous",
+      "diet": "Carnivore",
+      "height": "7.2 feet (hip height)",
+      "length": "30 feet",
+      "weight": "6,600 pounds",
+      "description": "Daspletosaurus is a genus of tyrannosaurid that lived in western North America between about 79 and 74.4 million years ago. Adults averaged 8.5–9 metres long and 2–3 tonnes, and it was an apex predator in its ecosystem.",
+      "image": "/Dinosaur-Explorer/images/Daspletosaurus.jpg",
+      "habitat": "North America (Alberta and Montana)",
+      "discovery": "Discovered in 1921 near Steveville, Alberta, by Charles M. Sternberg; named by Dale Russell in 1970",
+      "funFacts": [
+        "Its name means \"frightful lizard\"",
+        "It probably preyed on Centrosaurus and Hypacrosaurus",
+        "Its arms were proportionately longer than in other tyrannosaurids",
+        "In some areas it lived alongside Gorgosaurus"
+      ],
+      "source": {
+        "title": "Wikipedia: Daspletosaurus",
+        "url": "https://en.wikipedia.org/wiki/Daspletosaurus"
+      }
+    },
+    {
+      "name": "Gorgosaurus",
+      "period": "Late Cretaceous",
+      "diet": "Carnivore",
+      "height": "Not documented",
+      "length": "30 feet",
+      "weight": "6,600 pounds",
+      "description": "Gorgosaurus is a genus of tyrannosaurid that lived in western North America between about 76.5 and 73 million years ago. It measured 8–9 metres long and was an apex predator on a lush floodplain along an inland sea.",
+      "image": "/Dinosaur-Explorer/images/Gorgosaurus.jpg",
+      "habitat": "North America (Alberta and Montana)",
+      "discovery": "The holotype was discovered in 1913 by Charles M. Sternberg and described by Lawrence Lambe in 1914",
+      "funFacts": [
+        "Its name means \"dreadful lizard\"",
+        "It is the best-represented tyrannosaurid in the fossil record",
+        "It was very similar to its close relative Albertosaurus",
+        "It preyed on abundant ceratopsids and hadrosaurs"
+      ],
+      "source": {
+        "title": "Wikipedia: Gorgosaurus",
+        "url": "https://en.wikipedia.org/wiki/Gorgosaurus"
+      }
+    },
+    {
+      "name": "Camarasaurus",
+      "period": "Late Jurassic",
+      "diet": "Herbivore",
+      "height": "Not documented",
+      "length": "49 feet",
+      "weight": "28,000 pounds",
+      "description": "Camarasaurus is a genus of bulky sauropod that lived 155 to 143 million years ago in North America. Over 530 specimens are known, making it the most common dinosaur in the Morrison Formation and one of the best understood sauropods.",
+      "image": "/Dinosaur-Explorer/images/Camarasaurus.jpg",
+      "habitat": "North America (western United States)",
+      "discovery": "Named in 1877 by Edward Drinker Cope from fossils found at Garden Park, Colorado",
+      "funFacts": [
+        "Its name means \"chambered lizard\", after the hollows in its vertebrae",
+        "Its spoon-shaped teeth were rapidly replaced",
+        "One individual probably reached 40 years of age",
+        "It probably fed at heights of 2 to 5 metres"
+      ],
+      "source": {
+        "title": "Wikipedia: Camarasaurus",
+        "url": "https://en.wikipedia.org/wiki/Camarasaurus"
+      }
+    },
+    {
+      "name": "Mamenchisaurus",
+      "period": "Late Jurassic",
+      "diet": "Herbivore",
+      "height": "Not documented",
+      "length": "72 feet",
+      "weight": "40,000 pounds",
+      "description": "Mamenchisaurus is a genus of sauropod from China known for its remarkably long neck, which made up nearly half its total body length. Most species measured roughly 15 to 26 metres long.",
+      "image": "/Dinosaur-Explorer/images/Mamenchisaurus.jpg",
+      "habitat": "China, Asia",
+      "discovery": "First discovered in 1952 on a highway construction site in Sichuan Province; named Mamenchisaurus constructus in 1954 by C. C. Young",
+      "funFacts": [
+        "The neck of M. hochuanensis was 9.3 metres long",
+        "Numerous species have been assigned to the genus",
+        "Two undescribed vertebrae hint at individuals up to 35 metres long",
+        "Fossils come from the Sichuan Basin and Yunnan Province"
+      ],
+      "source": {
+        "title": "Wikipedia: Mamenchisaurus",
+        "url": "https://en.wikipedia.org/wiki/Mamenchisaurus"
+      }
+    },
+    {
+      "name": "Saltasaurus",
+      "period": "Late Cretaceous",
+      "diet": "Herbivore",
+      "height": "Not documented",
+      "length": "28 feet",
+      "weight": "5,500 pounds",
+      "description": "Saltasaurus is a genus of small titanosaur that lived about 70 million years ago in Argentina. It had a short neck and stubby limbs, and was the first sauropod known to have bony armour plates embedded in its skin.",
+      "image": "/Dinosaur-Explorer/images/Saltasaurus.jpg",
+      "habitat": "Argentina, South America",
+      "discovery": "Excavated between 1975 and 1977 by José Bonaparte, Martín Vince and Juan C. Leal; named by Bonaparte and Jaime E. Powell in 1980",
+      "funFacts": [
+        "Its name means \"lizard from Salta\"",
+        "Its armour plates (osteoderms) were up to 12 cm long",
+        "Remains of at least five individuals have been found",
+        "Its belly was extremely wide"
+      ],
+      "source": {
+        "title": "Wikipedia: Saltasaurus",
+        "url": "https://en.wikipedia.org/wiki/Saltasaurus"
+      }
+    },
+    {
+      "name": "Nigersaurus",
+      "period": "Early Cretaceous",
+      "diet": "Herbivore",
+      "height": "Not documented",
+      "length": "46 feet",
+      "weight": "8,800 pounds",
+      "description": "Nigersaurus is a genus of rebbachisaurid sauropod that lived about 115 to 105 million years ago in what is now Niger. Small for a sauropod, it had a short neck and a wide muzzle with more than 500 teeth.",
+      "image": "/Dinosaur-Explorer/images/Nigersaurus.jpg",
+      "habitat": "Niger, Africa",
+      "discovery": "First remains were found on Philippe Taquet’s 1965–1972 expeditions; it was named Nigersaurus taqueti in 1999",
+      "funFacts": [
+        "Its teeth were replaced around every 14 days",
+        "All of its teeth sat at the very front of its jaws",
+        "It probably fed with its head close to the ground",
+        "It weighed about as much as a modern elephant"
+      ],
+      "source": {
+        "title": "Wikipedia: Nigersaurus",
+        "url": "https://en.wikipedia.org/wiki/Nigersaurus"
+      }
+    },
+    {
+      "name": "Concavenator",
+      "period": "Early Cretaceous",
+      "diet": "Carnivore",
+      "height": "Not documented",
+      "length": "20 feet",
+      "weight": "880 pounds",
+      "description": "Concavenator is a genus of carcharodontosaurid that lived in Spain about 125 million years ago. It reached about 5–6 metres long and had tall spines on its last back vertebrae that formed a hump or sail.",
+      "image": "/Dinosaur-Explorer/images/Concavenator.jpg",
+      "habitat": "Spain, Europe",
+      "discovery": "Described in 2010 by Francisco Ortega, Fernando Escaso and José Luis Sanz from a nearly complete skeleton found at Las Hoyas",
+      "funFacts": [
+        "Its name means \"Cuenca hunter\"",
+        "Its species name, corcovatus, refers to its hump",
+        "Its forearm bone has bumps resembling the quill knobs of birds",
+        "It is known from a nearly complete skeleton"
+      ],
+      "source": {
+        "title": "Wikipedia: Concavenator",
+        "url": "https://en.wikipedia.org/wiki/Concavenator"
+      }
+    },
+    {
+      "name": "Yutyrannus",
+      "period": "Early Cretaceous",
+      "diet": "Carnivore",
+      "height": "Not documented",
+      "length": "33 feet",
+      "weight": "3,100 pounds",
+      "description": "Yutyrannus is a genus of tyrannosauroid that lived about 125 million years ago in what is now northeastern China. Its three fossils are the largest dinosaur specimens with direct evidence of feathers.",
+      "image": "/Dinosaur-Explorer/images/Yutyrannus.jpg",
+      "habitat": "Liaoning, China, Asia",
+      "discovery": "Named and described in 2012 by Xu Xing and colleagues from three nearly complete specimens from Liaoning Province",
+      "funFacts": [
+        "Its name means \"feathered tyrant\"",
+        "Its filament-like feathers were up to 20 cm long",
+        "It was about forty times heavier than the previous feathered record holder",
+        "Its feathers may have helped it keep warm in a cool climate"
+      ],
+      "source": {
+        "title": "Wikipedia: Yutyrannus",
+        "url": "https://en.wikipedia.org/wiki/Yutyrannus"
+      }
+    },
+    {
+      "name": "Deinocheirus",
+      "period": "Late Cretaceous",
+      "diet": "Omnivore",
+      "height": "12 feet (hip height)",
+      "length": "36 feet",
+      "weight": "14,300 pounds",
+      "description": "Deinocheirus is a large ornithomimosaur that lived about 70 million years ago in Mongolia. At about 11 metres long it is the largest of its group, with enormous arms, a sail along its back and a wide, duck-like bill.",
+      "image": "/Dinosaur-Explorer/images/Deinocheirus.jpg",
+      "habitat": "Mongolia, Asia",
+      "discovery": "Its giant arms were discovered on 9 July 1965 by Zofia Kielan-Jaworowska in the Nemegt Formation; more complete specimens were described in 2014",
+      "funFacts": [
+        "Its name means \"horrible hand\"",
+        "Its arms were 2.4 metres long",
+        "More than 1,400 gastroliths were found inside one specimen",
+        "Parts of two specimens were looted from Mongolia and returned in 2014"
+      ],
+      "source": {
+        "title": "Wikipedia: Deinocheirus",
+        "url": "https://en.wikipedia.org/wiki/Deinocheirus"
+      }
     }
   ]
 }
